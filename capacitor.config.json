@@ -1,0 +1,7 @@
+{
+  "appId": "com.tiksave.app",
+  "appName": "TikSave",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": { "androidScheme": "https" }
+}
